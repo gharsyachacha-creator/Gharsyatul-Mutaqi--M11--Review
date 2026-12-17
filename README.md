@@ -47,12 +47,10 @@ Dari review paper ini, saya memahami bahwa menangani data teks media sosial berb
 ## 8. Uji Coba di Google Colab
 **Notebook / file yang dicoba:** File dataset dan skrip dari repositori `okkyibrohim/id-multi-label-hate-speech-and-abusive-language-detection` yang dibuka melalui Google Colab.
 
-*(Tempel screenshot hasil atau pesan error Google Colab Anda di bawah baris ini)*
-
-![Hasil Uji Coba Google Colab](link-gambar-hasil-upload.png)
+<img width="1366" height="768" alt="image" src="https://github.com/user-attachments/assets/600c069a-5a56-4424-ae8f-218d4ff4d11f" />
 
 **Catatan uji coba:**  
-*(Isi sesuai yang terjadi saat Anda menjalankannya di Colab. Jika hanya ada file dataset/CSV di repo dan tidak ada `.ipynb`, Anda cukup membuat 1 notebook baru di Colab untuk memuat file CSV dari repositori tersebut, lalu jalankan dan screenshot output tabel `df.head()`-nya.)*
+Pada repositori resmi penulis (`okkyibrohim/id-multi-label-hate-speech-and-abusive-language-detection`), hanya tersedia file dataset CSV (`data.csv`) dan kamus pendukung tanpa file notebook `.ipynb` bawaan. Oleh karena itu, saya membuat 1 notebook baru di Google Colab untuk memuat file CSV tersebut menggunakan `pandas` dan menampilkan jumlah data (`13.169` baris, `13` kolom) beserta contoh isi cuitan bahasa Indonesia melalui `df.head()`. Seluruh proses berjalan lancar tanpa error.
 
 ## 9. Sumber
 1. Ibrohim, M. O., & Budi, I. (2019). Multi-Label Hate Speech and Abusive Language Detection in Indonesian Twitter. *Proceedings of the Third Workshop on Abusive Language Online*, 46–57. https://aclanthology.org/W19-3506/
